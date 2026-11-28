@@ -4,7 +4,10 @@ Newly packed font files combining open-source typefaces [Inter](https://github.c
 
 ### Changelog
 **1.0.6**
-- Smaller font files (about 220 MB down to 130 MB): removed the TrueType hinting instructions and glyph names. Same characters, glyphs, outlines and widths; Kodi renders with FreeType's light hinting, which doesn't use those instructions, so text looks the same.
+- Smaller font files (about 220 MB down to 71 MB). Kodi renders with FreeType's light hinting, which doesn't use TrueType hinting instructions, so every character that stays looks exactly the same.
+  - Removed the TrueType hinting instructions and glyph names from all fonts.
+  - Simplified Chinese (SC) fonts keep the Han characters in GB2312 and Big5, the everyday simplified and traditional sets (15,443 of 27,680). Rare and archaic characters are removed.
+  - Korean (KR) fonts keep every Hangul syllable and drop Hanja, apart from the 116 that FreeType's auto-hinter measures to line up Hangul.
 
 **1.0.5**
 - Removed sub-folder structure due to issue on some configurations where  /KR/ and /SC/ sub folder structure would make fonts unavailable https://github.com/realcopacetic/resource.fonts.copacetic/issues/4
