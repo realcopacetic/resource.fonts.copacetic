@@ -3,6 +3,9 @@
 Newly packed font files combining open-source typefaces [Inter](https://github.com/rsms/inter) for western character sets (Latin, Greek, etc) and [Noto Sans CJK](https://github.com/notofonts/noto-cjk) for CJK characters.
 
 ### Changelog
+**1.0.6**
+- Smaller font files (about 220 MB down to 130 MB): removed the TrueType hinting instructions and glyph names. Same characters, glyphs, outlines and widths; Kodi renders with FreeType's light hinting, which doesn't use those instructions, so text looks the same.
+
 **1.0.5**
 - Removed sub-folder structure due to issue on some configurations where  /KR/ and /SC/ sub folder structure would make fonts unavailable https://github.com/realcopacetic/resource.fonts.copacetic/issues/4
 - Added medium weight to Inter + Noto Sans fontsets for Korean (KR) and Simplified Chinese (SC) https://github.com/realcopacetic/resource.fonts.copacetic/issues/5
