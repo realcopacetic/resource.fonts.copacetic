@@ -3,6 +3,9 @@
 Newly packed font files combining open-source typefaces [Inter](https://github.com/rsms/inter) for western character sets (Latin, Greek, etc) and [Noto Sans CJK](https://github.com/notofonts/noto-cjk) for CJK characters.
 
 ### Changelog
+**1.0.7**
+- Added the Chinese full-width punctuation (，。：；！？、（）《》「」 and the rest of U+3000–303F and U+FF00–FFEF) to the Simplified Chinese (SC) fonts and to Korean (KR) Medium, copied from Noto Sans SC / KR at the matching weight. They showed as boxes before https://github.com/realcopacetic/skin.copacetic/issues/219
+
 **1.0.6**
 - Smaller font files (about 220 MB down to 71 MB). Kodi renders with FreeType's light hinting, which doesn't use TrueType hinting instructions, so every character that stays looks exactly the same.
   - Removed the TrueType hinting instructions and glyph names from all fonts.
